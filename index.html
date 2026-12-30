@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espaço Bitamo Cabelos — Perucas, Jumbos e Cosméticos em Nova Iguaçu</title>
+<meta name="description" content="Espaço Bitamo Cabelos: perucas, jumbos, cosméticos, cabelos em fibras e orgânicos em Santa Rita, Nova Iguaçu/RJ. Entregamos — taxa conforme o seu endereço. Peça pelo WhatsApp (21) 97312-3905.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<style>
+:root{--preto:#0a0a0a;--amarelo:#ffd600;--dourado:#d4af37;--creme:#f5edd6;--verde:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--preto);color:var(--creme);line-height:1.5}
+a{color:inherit}
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.96);border-bottom:2px solid var(--dourado);display:flex;align-items:center;gap:12px;padding:8px 14px}
+header img{width:52px;height:52px;border-radius:50%;border:2px solid var(--dourado);object-fit:cover}
+header .nome{font-weight:800;color:var(--amarelo);letter-spacing:.5px;line-height:1.15}
+header .nome small{display:block;color:var(--dourado);font-weight:600;font-size:.72rem}
+header nav{margin-left:auto;display:flex;gap:14px;font-size:.9rem}
+header nav a{text-decoration:none;color:var(--creme)}
+@media(max-width:640px){header nav a:not(.cta){display:none}}
+.hero{text-align:center;padding:28px 16px 8px;background:radial-gradient(ellipse at top,#2a2205,#0a0a0a 70%)}
+.hero img.logo{width:min(300px,72vw);border-radius:18px;border:2px solid var(--dourado)}
+.hero h1{color:var(--amarelo);font-size:clamp(1.7rem,6vw,2.6rem);margin:16px 0 6px;text-transform:uppercase}
+.hero p{max-width:620px;margin:0 auto 18px}
+.botoes{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:0 14px 26px}
+.btn{display:inline-block;padding:14px 22px;border-radius:999px;font-weight:800;text-decoration:none;border:2px solid var(--dourado);cursor:pointer;font-size:1rem}
+.btn-app{background:var(--amarelo);color:#111;border-color:var(--amarelo)}
+.btn-wa{background:var(--verde);color:#062b16;border-color:var(--verde)}
+.btn-ghost{background:transparent;color:var(--amarelo)}
+section{padding:30px 16px;max-width:1100px;margin:0 auto}
+h2{color:var(--amarelo);text-transform:uppercase;margin-bottom:14px;font-size:1.4rem}
+.destaque{background:#171204;border:2px solid var(--dourado);border-radius:16px;padding:20px;text-align:center}
+.destaque strong{color:var(--amarelo);font-size:1.15rem}
+.busca{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.busca input{flex:1;min-width:200px;padding:12px 16px;border-radius:999px;border:2px solid var(--dourado);background:#141414;color:var(--creme);font-size:1rem}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.filtros button{padding:8px 16px;border-radius:999px;border:2px solid var(--dourado);background:transparent;color:var(--creme);font-weight:700;cursor:pointer}
+.filtros button.ativo{background:var(--amarelo);color:#111;border-color:var(--amarelo)}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:#141414;border:1px solid #3a2f10;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:300px;object-fit:cover}
+.card .corpo{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{color:#fff;font-size:1.05rem}
+.card .cat{color:var(--dourado);font-size:.8rem;text-transform:uppercase;font-weight:700}
+.card .preco{color:var(--amarelo);font-weight:800}
+.card button{margin-top:auto;padding:12px;border:none;border-radius:999px;background:var(--verde);color:#062b16;font-weight:800;cursor:pointer;font-size:.95rem}
+.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.fotos img{width:100%;height:220px;object-fit:cover;border-radius:12px;border:1px solid #3a2f10}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.caixa{background:#141414;border:1px solid #3a2f10;border-radius:16px;padding:18px}
+.caixa h3{color:var(--amarelo);margin-bottom:8px}
+.mapa{width:100%;height:380px;border:2px solid var(--dourado);border-radius:16px}
+footer{text-align:center;padding:28px 16px 110px;border-top:2px solid var(--dourado);color:#cbbd8f;font-size:.9rem}
+.flutuante{position:fixed;right:16px;bottom:16px;z-index:60;background:var(--verde);color:#062b16;font-weight:800;padding:14px 20px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.barra-carrinho{position:fixed;left:12px;bottom:16px;z-index:60;background:var(--amarelo);color:#111;font-weight:800;padding:14px 20px;border-radius:999px;border:none;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.5);display:none}
+dialog{background:#141414;color:var(--creme);border:2px solid var(--dourado);border-radius:16px;padding:22px;max-width:min(92vw,480px);margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog h3{color:var(--amarelo);margin-bottom:10px}
+dialog ol{margin:10px 0 10px 22px}
+dialog .fechar{margin-top:14px;padding:10px 20px;border-radius:999px;border:none;background:var(--amarelo);font-weight:800;cursor:pointer}
+.item-carrinho{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #3a2f10}
+.item-carrinho button{width:32px;height:32px;border-radius:50%;border:2px solid var(--dourado);background:transparent;color:var(--amarelo);font-weight:800;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <img src="img/logo.png" alt="Logo Espaço Bitamo Cabelos">
+  <div class="nome">ESPAÇO BITAMO CABELOS<small>Perucas • Jumbos • Cosméticos</small></div>
+  <nav>
+    <a href="#produtos">Produtos</a>
+    <a href="#delivery">Delivery</a>
+    <a href="#onde-estamos">Onde estamos</a>
+    <a class="cta" href="https://wa.me/5521973123905?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Espa%C3%A7o%20Bitamo%20Cabelos." target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <img class="logo" src="img/logo.png" alt="Espaço Bitamo Cabelos — perucas, jumbos, cosméticos, cabelos em fibras e orgânicos">
+  <h1>Espaço Bitamo Cabelos</h1>
+  <p>Perucas, jumbos, cosméticos e cabelos em fibras e orgânicos em Santa Rita, Nova Iguaçu. Entregamos — taxa de entrega conforme o seu endereço.</p>
+</div>
+<div class="botoes">
+  <button class="btn btn-app" id="btn-instalar" type="button">📲 Baixar aplicativo</button>
+  <a class="btn btn-wa" href="https://wa.me/5521973123905?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido%20no%20Espa%C3%A7o%20Bitamo%20Cabelos." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+  <a class="btn btn-ghost" href="#produtos">Ver produtos</a>
+</div>
+
+<section id="delivery">
+  <div class="destaque">
+    <strong>🛵 Entregamos! Taxa de entrega: consulte pelo seu endereço</strong>
+    <p>Digite seu bairro ou endereço e a gente confirma a taxa no WhatsApp. Aceitamos <strong>Pix</strong>.</p>
+    <div class="busca" style="justify-content:center;margin-top:14px">
+      <input id="endereco-cliente" type="text" placeholder="Seu bairro ou endereço (ex.: Santa Rita, Nova Iguaçu)" aria-label="Seu bairro ou endereço">
+      <button class="btn btn-wa" id="btn-taxa" type="button">Consultar taxa</button>
+    </div>
+  </div>
+</section>
+
+<section id="produtos">
+  <h2>Nossos produtos</h2>
+  <div class="busca">
+    <input id="busca" type="search" placeholder="Buscar: peruca, jumbo, Amara, crochet..." aria-label="Buscar produto">
+  </div>
+  <div class="filtros" id="filtros"></div>
+  <div class="grade" id="grade"></div>
+  <p id="sem-resultado" style="display:none;text-align:center;padding:20px">Nenhum produto encontrado. Chama no WhatsApp que a gente ajuda! 💛</p>
+</section>
+
+<section>
+  <h2>Conheça a loja</h2>
+  <div class="fotos">
+    <img src="img/fachada-logo.jpg" alt="Fachada do Espaço Bitamo Cabelos" loading="lazy">
+    <img src="img/perucas.jpg" alt="Perucas e cabelos expostos na loja" loading="lazy">
+    <img src="img/jumbos.jpg" alt="Jumbos Double Triple Super X na loja" loading="lazy">
+    <img src="img/amara-maya.jpg" alt="Cabelos Cherey Amara e Bio Orgânica Maya" loading="lazy">
+    <img src="img/perucas-coloridas.jpg" alt="Perucas coloridas em manequins" loading="lazy">
+    <img src="img/fachada.jpg" alt="Entrada do Espaço Bitamo Cabelos" loading="lazy">
+  </div>
+</section>
+
+<section>
+  <div class="info">
+    <div class="caixa">
+      <h3>🕘 Horário de funcionamento</h3>
+      <p>Segunda a sexta: <strong>09h às 17h</strong><br>
+      Sábado: <strong>09h às 14h</strong><br>
+      Domingo: consulte no WhatsApp</p>
+    </div>
+    <div class="caixa">
+      <h3>💳 Pagamento</h3>
+      <p>Aceitamos <strong>Pix</strong>. Pedido confirmado pelo WhatsApp <strong>(21) 97312-3905</strong>.</p>
+    </div>
+    <div class="caixa">
+      <h3>📍 Endereço</h3>
+      <p>Avenida Francisco Barone, 474<br>Santa Rita, Nova Iguaçu/RJ<br>CEP 26050-640</p>
+    </div>
+  </div>
+</section>
+
+<section id="onde-estamos">
+  <h2>Onde estamos</h2>
+  <iframe class="mapa" title="Mapa do Google Maps — Espaço Bitamo Cabelos"
+    src="https://www.google.com/maps?q=Avenida%20Francisco%20Barone%2C%20474%20-%20Santa%20Rita%2C%20Nova%20Igua%C3%A7u%2FRJ%2C%2026050-640&output=embed"
+    loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+  <div class="botoes" style="padding-top:18px">
+    <a class="btn btn-app" href="https://www.google.com/maps/dir/?api=1&destination=Avenida%20Francisco%20Barone%2C%20474%20-%20Santa%20Rita%2C%20Nova%20Igua%C3%A7u%2FRJ%2C%2026050-640" target="_blank" rel="noopener">Como chegar no Google Maps</a>
+  </div>
+</section>
+
+<footer>
+  <p><strong>Espaço Bitamo Cabelos</strong> — Avenida Francisco Barone, 474, Santa Rita, Nova Iguaçu/RJ</p>
+  <p>WhatsApp: (21) 97312-3905 • Seg–sex 09h–17h • Sáb 09h–14h</p>
+</footer>
+
+<button class="barra-carrinho" id="barra-carrinho" type="button">🛒 Meu pedido (<span id="qtd-carrinho">0</span>)</button>
+<a class="flutuante" href="https://wa.me/5521973123905?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Espa%C3%A7o%20Bitamo%20Cabelos." target="_blank" rel="noopener">WhatsApp</a>
+
+<dialog id="dlg-instalar">
+  <h3>Baixar o aplicativo da loja</h3>
+  <div id="instalar-texto"></div>
+  <button class="fechar" onclick="document.getElementById('dlg-instalar').close()">Entendi</button>
+</dialog>
+
+<dialog id="dlg-carrinho">
+  <h3>🛒 Meu pedido</h3>
+  <div id="itens-carrinho"></div>
+  <p style="margin-top:12px">Preços e taxa de entrega são confirmados no WhatsApp. Aceitamos Pix.</p>
+  <div class="botoes" style="padding:16px 0 0">
+    <button class="btn btn-wa" id="btn-finalizar" type="button">Finalizar pelo WhatsApp</button>
+    <button class="fechar" onclick="document.getElementById('dlg-carrinho').close()">Continuar vendo</button>
+  </div>
+</dialog>
+
+<script>
+const WHATS='5521973123905';
+const PRODUTOS=[
+ {nome:'Perucas lisas e cacheadas',cat:'Perucas',img:'img/perucas.jpg',desc:'Vários modelos e cores nos manequins da loja.'},
+ {nome:'Perucas coloridas',cat:'Perucas',img:'img/perucas-coloridas.jpg',desc:'Rosa, lilás e outras cores para você arrasar.'},
+ {nome:'Jumbo Double Triple Super X',cat:'Jumbos',img:'img/jumbos.jpg',desc:'Jumbo braid para tranças, várias cores.'},
+ {nome:'Cherey Amara 316g',cat:'Fibras e orgânicos',img:'img/amara-maya.jpg',desc:'Cabelo em fibra, cores variadas.'},
+ {nome:'Bio Orgânica Maya 300g',cat:'Fibras e orgânicos',img:'img/amara-maya.jpg',desc:'Cabelo orgânico ondulado.'},
+ {nome:'Crochet Braid e Pixie',cat:'Crochet',img:'img/perucas.jpg',desc:'Modelos para crochet braid.'},
+ {nome:'Cosméticos e cuidados',cat:'Cosméticos',img:'img/fachada.jpg',desc:'Produtos de cuidado para o seu cabelo.'},
+ {nome:'Cabelos em fibras e orgânicos',cat:'Fibras e orgânicos',img:'img/fachada-logo.jpg',desc:'E muito mais na loja. Consulte cores e modelos.'}
+];
+let categoria='Todos', carrinho={};
+const grade=document.getElementById('grade'), filtros=document.getElementById('filtros');
+['Todos',...new Set(PRODUTOS.map(p=>p.cat))].forEach(c=>{
+  const b=document.createElement('button');b.textContent=c;if(c==='Todos')b.className='ativo';
+  b.onclick=()=>{categoria=c;[...filtros.children].forEach(x=>x.classList.toggle('ativo',x===b));render();};
+  filtros.appendChild(b);
+});
+function render(){
+  const q=document.getElementById('busca').value.trim().toLowerCase();
+  const lista=PRODUTOS.filter(p=>(categoria==='Todos'||p.cat===categoria)&&(!q||(p.nome+' '+p.cat+' '+p.desc).toLowerCase().includes(q)));
+  grade.innerHTML=lista.map(p=>{
+    const i=PRODUTOS.indexOf(p);
+    return '<article class="card"><img src="'+p.img+'" alt="'+p.nome+'" loading="lazy"><div class="corpo">'
+      +'<span class="cat">'+p.cat+'</span><h3>'+p.nome+'</h3><p>'+p.desc+'</p>'
+      +'<span class="preco">Consulte no WhatsApp</span>'
+      +'<button type="button" onclick="adicionar('+i+')">Adicionar ao pedido</button></div></article>';
+  }).join('');
+  document.getElementById('sem-resultado').style.display=lista.length?'none':'block';
+}
+document.getElementById('busca').addEventListener('input',render);
+function adicionar(i){carrinho[i]=(carrinho[i]||0)+1;atualizarBarra();}
+function mudar(i,d){carrinho[i]=(carrinho[i]||0)+d;if(carrinho[i]<=0)delete carrinho[i];atualizarBarra();renderCarrinho();}
+function atualizarBarra(){
+  const q=Object.values(carrinho).reduce((a,b)=>a+b,0);
+  document.getElementById('qtd-carrinho').textContent=q;
+  document.getElementById('barra-carrinho').style.display=q?'block':'none';
+}
+function renderCarrinho(){
+  const el=document.getElementById('itens-carrinho');
+  const itens=Object.entries(carrinho);
+  el.innerHTML=itens.length?itens.map(function(e){var i=e[0],q=e[1];
+    return '<div class="item-carrinho"><span>'+PRODUTOS[i].nome+'</span>'
+    +'<span><button onclick="mudar('+i+',-1)">−</button> '+q+' <button onclick="mudar('+i+',1)">+</button></span></div>';}).join('')
+    :'<p>Seu pedido está vazio.</p>';
+}
+document.getElementById('barra-carrinho').onclick=function(){renderCarrinho();document.getElementById('dlg-carrinho').showModal();};
+document.getElementById('btn-finalizar').onclick=function(){
+  const itens=Object.entries(carrinho);
+  if(!itens.length)return;
+  const end=document.getElementById('endereco-cliente').value.trim();
+  let msg='Olá! Quero fazer um pedido no Espaço Bitamo Cabelos:\n'+itens.map(function(e){return '• '+e[1]+'x '+PRODUTOS[e[0]].nome;}).join('\n');
+  msg+=end?'\n\nEntrega para: '+end+'\nQual a taxa de entrega?':'\n\nQual a taxa de entrega para o meu endereço?';
+  msg+='\nPagamento no Pix.';
+  window.open('https://wa.me/'+WHATS+'?text='+encodeURIComponent(msg),'_blank');
+};
+document.getElementById('btn-taxa').onclick=function(){
+  const end=document.getElementById('endereco-cliente').value.trim();
+  if(!end){alert('Digite seu bairro ou endereço para consultar a taxa.');document.getElementById('endereco-cliente').focus();return;}
+  const msg='Olá! Vim pelo site do Espaço Bitamo Cabelos. Vocês entregam em: '+end+'? Qual a taxa de entrega?';
+  window.open('https://wa.me/'+WHATS+'?text='+encodeURIComponent(msg),'_blank');
+};
+let promptInstalar=null;
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();promptInstalar=e;});
+document.getElementById('btn-instalar').onclick=async function(){
+  if(promptInstalar){promptInstalar.prompt();await promptInstalar.userChoice;promptInstalar=null;return;}
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  document.getElementById('instalar-texto').innerHTML=ios
+    ?'<p>No iPhone, instale assim:</p><ol><li>Toque em <strong>Compartilhar</strong> (quadrado com seta para cima)</li><li>Toque em <strong>Adicionar à Tela de Início</strong></li><li>Toque em <strong>Adicionar</strong></li></ol><p>Pronto: o aplicativo da loja fica na sua tela inicial. 💛</p>'
+    :'<p>No Android, instale assim:</p><ol><li>Toque no menu <strong>⋮</strong> do navegador</li><li>Toque em <strong>Instalar aplicativo</strong> ou <strong>Adicionar à tela inicial</strong></li><li>Confirme em <strong>Instalar/Adicionar</strong></li></ol><p>Pronto: o aplicativo da loja fica na sua tela inicial. 💛</p>';
+  document.getElementById('dlg-instalar').showModal();
+};
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
+render();
+</script>
+</body>
+</html>
